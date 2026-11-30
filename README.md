@@ -29,8 +29,10 @@ Repo instructeur — le repo apprenant est [data-scientist-bootcamp-2026-05](htt
 05-deep-learning/
 ├── cours/                # 01 Fondamentaux IA/ML/DL · 02 Checkpoint 9 Réseau de neurones
 │   │                     # 03 Forward & Backward Propagation · 04 Concevoir et entraîner des CNN
-│   │                     # 05 Feature Extraction vs Fine-Tuning (NumPy, sans TensorFlow)
-│   └── images/           # Illustrations des cours 03, 04 et 05
+│   │                     # 05 Feature Extraction vs Fine-Tuning · 06 Encoder-Decoder and BERT
+│   │                     # 07 Advanced Architectures : Autoencoders, VAE, Diffusion Models
+│   │                     # (05 à 07 : NumPy et scikit-learn uniquement, sans TensorFlow/PyTorch)
+│   └── images/           # Illustrations des cours 03 à 07
 └── notebooks/            # Notebooks interactifs (TensorFlow/Keras pour le 04 ; Colab + GPU conseillé)
 
 06-deploiement/
