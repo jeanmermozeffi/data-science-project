@@ -31,9 +31,12 @@ Repo instructeur — le repo apprenant est [data-scientist-bootcamp-2026-05](htt
 │   │                     # 03 Forward & Backward Propagation · 04 Concevoir et entraîner des CNN
 │   │                     # 05 Feature Extraction vs Fine-Tuning · 06 Encoder-Decoder and BERT
 │   │                     # 07 Advanced Architectures : Autoencoders, VAE, Diffusion Models
-│   │                     # (05 à 07 : NumPy et scikit-learn uniquement, sans TensorFlow/PyTorch)
-│   └── images/           # Illustrations des cours 03 à 07
-└── notebooks/            # Notebooks interactifs (TensorFlow/Keras pour le 04 ; Colab + GPU conseillé)
+│   │                     # 08 RNN, LSTM et GRU : modéliser les séquences
+│   │                     # (05 à 08 : NumPy et scikit-learn uniquement ; Keras seulement pour la partie
+│   │                     #  application du cours 08, sans TensorFlow/PyTorch pour le mécanisme)
+│   └── images/           # Illustrations des cours 03 à 08
+├── notebooks/            # Notebooks interactifs (TensorFlow/Keras pour le 04 ; Colab + GPU conseillé)
+└── TP/                   # TD de clôture : génération de prénoms avec RNN/LSTM/GRU (énoncé + guide + notebook)
 
 06-deploiement/
 ├── cours/                # 01 Model Serving with Streamlit (cas d'usage complet : scoring de crédit, de A à Z)
