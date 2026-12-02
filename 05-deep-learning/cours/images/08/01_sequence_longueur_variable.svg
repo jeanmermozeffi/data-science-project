@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="860" height="380" rx="14" fill="#fcfcfb"/>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker></defs>
+<text x="430" y="30" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">Pourquoi un réseau dense classique ne sait pas lire des phrases de longueur variable</text>
+
+<text x="210" y="62" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">① Réseau dense : nombre d'entrées FIXE</text>
+<rect x="60" y="80" width="56" height="46" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="88" y="107" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">x1</text>
+<rect x="126" y="80" width="56" height="46" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="154" y="107" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">x2</text>
+<rect x="192" y="80" width="56" height="46" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="220" y="107" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">x3</text>
+<rect x="258" y="80" width="56" height="46" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="286" y="107" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">x4</text>
+<line x1="88" y1="126" x2="215" y2="180" stroke="#52514e" stroke-width="1.5"/>
+<line x1="154" y1="126" x2="215" y2="180" stroke="#52514e" stroke-width="1.5"/>
+<line x1="220" y1="126" x2="215" y2="180" stroke="#52514e" stroke-width="1.5"/>
+<line x1="286" y1="126" x2="215" y2="180" stroke="#52514e" stroke-width="1.5"/>
+<circle cx="215" cy="190" r="12" fill="#e8eef6" stroke="#7b93b3" stroke-width="2"/>
+
+<text x="210" y="228" font-size="12" fill="#52514e" text-anchor="middle">"Chat." (1 mot) → il faut remplir 3 cases vides</text>
+<rect x="78" y="240" width="40" height="30" rx="6" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="98" y="260" font-size="11" fill="#0b0b0b" text-anchor="middle">Chat</text>
+<rect x="122" y="240" width="40" height="30" rx="6" fill="#f0f0ee" stroke="#b8b6b0" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="142" y="260" font-size="11" fill="#9a9890" text-anchor="middle">∅</text>
+<rect x="166" y="240" width="40" height="30" rx="6" fill="#f0f0ee" stroke="#b8b6b0" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="186" y="260" font-size="11" fill="#9a9890" text-anchor="middle">∅</text>
+<rect x="210" y="240" width="40" height="30" rx="6" fill="#f0f0ee" stroke="#b8b6b0" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="230" y="260" font-size="11" fill="#9a9890" text-anchor="middle">∅</text>
+
+<text x="210" y="298" font-size="12" fill="#52514e" text-anchor="middle">"Le chat noir dormait." (4 mots) → il faut TRONQUER</text>
+<rect x="78" y="310" width="40" height="30" rx="6" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="98" y="330" font-size="11" fill="#0b0b0b" text-anchor="middle">Le</text>
+<rect x="122" y="310" width="40" height="30" rx="6" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="142" y="330" font-size="11" fill="#0b0b0b" text-anchor="middle">chat</text>
+<rect x="166" y="310" width="40" height="30" rx="6" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="186" y="330" font-size="11" fill="#0b0b0b" text-anchor="middle">noir</text>
+<rect x="210" y="310" width="40" height="30" rx="6" fill="#f3d9d0" stroke="#d4581f" stroke-width="2"/>
+<text x="230" y="330" font-size="10" fill="#d4581f" text-anchor="middle">✂ perdu</text>
+
+<line x1="430" y1="60" x2="430" y2="350" stroke="#e3e2dd" stroke-width="2"/>
+
+<text x="650" y="62" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">② Réseau récurrent (RNN) : lit un token à la fois</text>
+<rect x="470" y="150" width="60" height="50" rx="8" fill="#e3f6ee" stroke="#14875e" stroke-width="2"/>
+<text x="500" y="180" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">h1</text>
+<text x="500" y="135" font-size="11" fill="#52514e" text-anchor="middle">Le</text>
+<line x1="530" y1="175" x2="580" y2="175" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
+<rect x="580" y="150" width="60" height="50" rx="8" fill="#e3f6ee" stroke="#14875e" stroke-width="2"/>
+<text x="610" y="180" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">h2</text>
+<text x="610" y="135" font-size="11" fill="#52514e" text-anchor="middle">chat</text>
+<line x1="640" y1="175" x2="690" y2="175" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
+<rect x="690" y="150" width="60" height="50" rx="8" fill="#e3f6ee" stroke="#14875e" stroke-width="2"/>
+<text x="720" y="180" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">h3</text>
+<text x="720" y="135" font-size="11" fill="#52514e" text-anchor="middle">noir</text>
+<line x1="750" y1="175" x2="800" y2="175" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
+<text x="820" y="180" font-size="18" fill="#52514e" text-anchor="middle">…</text>
+
+<text x="650" y="240" font-size="12" fill="#52514e" text-anchor="middle">même mécanisme recopié à CHAQUE pas de temps</text>
+<text x="650" y="260" font-size="12" fill="#52514e" text-anchor="middle">(mêmes poids Wxh, Whh, Why réutilisés)</text>
+<text x="650" y="290" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">✅ s'adapte à n'importe quelle longueur de phrase</text>
+<text x="650" y="312" font-size="12" fill="#52514e" text-anchor="middle">1 mot, 4 mots, 50 mots : aucune troncature, aucun remplissage</text>
+</svg>

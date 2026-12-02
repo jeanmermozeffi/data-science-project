@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="860" height="420" rx="14" fill="#fcfcfb"/>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52514e"/></marker></defs>
+<text x="430" y="30" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">La cellule LSTM : un état de cellule C_t protégé par trois portes</text>
+
+<rect x="60" y="60" width="740" height="300" rx="12" fill="#ffffff" stroke="#d6d4cd" stroke-width="2"/>
+
+<line x1="90" y1="100" x2="800" y2="100" stroke="#14875e" stroke-width="3"/>
+<text x="90" y="88" font-size="12" fill="#14875e" text-anchor="start" font-weight="bold">état de cellule C_t-1 ──────────────────────────────────► C_t  (autoroute de la mémoire)</text>
+
+<rect x="130" y="150" width="90" height="56" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="175" y="175" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">f_t</text>
+<text x="175" y="192" font-size="10" fill="#52514e" text-anchor="middle">porte d'OUBLI</text>
+<text x="175" y="135" font-size="10" fill="#52514e" text-anchor="middle">σ(Wf·[h_t-1,x_t])</text>
+<line x1="175" y1="150" x2="175" y2="100" stroke="#d4581f" stroke-width="2" marker-end="url(#fl)"/>
+
+<rect x="270" y="150" width="90" height="56" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="315" y="175" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">i_t</text>
+<text x="315" y="192" font-size="10" fill="#52514e" text-anchor="middle">porte d'ENTRÉE</text>
+<text x="315" y="135" font-size="10" fill="#52514e" text-anchor="middle">σ(Wi·[h_t-1,x_t])</text>
+
+<rect x="370" y="150" width="90" height="56" rx="8" fill="#e8eef6" stroke="#7b93b3" stroke-width="2"/>
+<text x="415" y="175" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">C̃_t</text>
+<text x="415" y="192" font-size="9.5" fill="#52514e" text-anchor="middle">candidat (tanh)</text>
+<line x1="315" y1="206" x2="315" y2="240" stroke="#52514e" stroke-width="2"/>
+<line x1="415" y1="206" x2="415" y2="240" stroke="#52514e" stroke-width="2"/>
+<circle cx="365" cy="240" r="14" fill="#fcfcfb" stroke="#52514e" stroke-width="2"/>
+<text x="365" y="245" font-size="14" fill="#0b0b0b" text-anchor="middle">×</text>
+<line x1="315" y1="240" x2="351" y2="240" stroke="#52514e" stroke-width="2"/>
+<line x1="415" y1="240" x2="379" y2="240" stroke="#52514e" stroke-width="2"/>
+<line x1="365" y1="226" x2="365" y2="100" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
+<text x="400" y="225" font-size="10" fill="#52514e" text-anchor="start">ajoute la nouvelle info retenue</text>
+
+<circle cx="175" cy="100" r="0" fill="none"/>
+<circle cx="245" cy="100" r="14" fill="#fcfcfb" stroke="#52514e" stroke-width="2"/>
+<text x="245" y="105" font-size="14" fill="#0b0b0b" text-anchor="middle">×</text>
+
+<rect x="500" y="150" width="90" height="56" rx="8" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
+<text x="545" y="175" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">o_t</text>
+<text x="545" y="192" font-size="10" fill="#52514e" text-anchor="middle">porte de SORTIE</text>
+<text x="545" y="135" font-size="10" fill="#52514e" text-anchor="middle">σ(Wo·[h_t-1,x_t])</text>
+
+<rect x="600" y="240" width="90" height="56" rx="8" fill="#e3f6ee" stroke="#14875e" stroke-width="2"/>
+<text x="645" y="265" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">tanh(C_t)</text>
+<line x1="645" y1="100" x2="645" y2="240" stroke="#14875e" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="645" cy="310" r="14" fill="#fcfcfb" stroke="#52514e" stroke-width="2"/>
+<text x="645" y="315" font-size="14" fill="#0b0b0b" text-anchor="middle">×</text>
+<line x1="645" y1="296" x2="645" y2="296" stroke="#52514e" stroke-width="2"/>
+<line x1="545" y1="206" x2="545" y2="310" stroke="#52514e" stroke-width="2"/>
+<line x1="545" y1="310" x2="631" y2="310" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="645" y1="296" x2="645" y2="324" stroke="#52514e" stroke-width="0"/>
+<line x1="645" y1="324" x2="645" y2="340" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
+<text x="700" y="330" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="bold">h_t</text>
+
+<text x="430" y="385" font-size="12" fill="#52514e" text-anchor="middle">f_t décide ce qu'on OUBLIE de C_t-1 · i_t·C̃_t décide ce qu'on AJOUTE · o_t décide ce que h_t RÉVÈLE de C_t</text>
+<text x="430" y="405" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold">🔑 l'addition sur l'autoroute C_t (pas une multiplication) laisse le gradient circuler sans trop s'atténuer</text>
+</svg>

@@ -27,7 +27,7 @@
 <line x1="695" y1="168" x2="745" y2="168" stroke="#52514e" stroke-width="2" marker-end="url(#fl)"/>
 <text x="430" y="230" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal" font-style="normal" >le gradient doit remonter h5 → h4 → h3 → h2 → h1 → h0 pour corriger le tout début</text>
 <path d="M 790 196 C 790 260, 90 260, 90 196" fill="none" stroke="#d4581f" stroke-width="2" marker-end="url(#fl)"/>
-<text x="430" y="285" font-size="12" fill="#d4581f" text-anchor="middle" font-weight="normal" font-style="italic" >à chaque étape, le gradient est multiplié : s'il est < 1, il s'évanouit avant d'arriver</text>
+<text x="430" y="285" font-size="12" fill="#d4581f" text-anchor="middle" font-weight="normal" font-style="italic" >à chaque étape, le gradient est multiplié : s'il est &lt; 1, il s'évanouit avant d'arriver</text>
 <text x="430" y="305" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="bold" font-style="normal" >⚠️ le réseau "oublie" les informations trop anciennes dans la séquence</text>
 <rect x="40" y="325" width="16" height="16" rx="4" fill="#fde7dc" stroke="#d4581f" stroke-width="2"/>
 <text x="64" y="338" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal" font-style="normal" >état caché intermédiaire</text>
